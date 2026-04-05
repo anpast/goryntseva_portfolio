@@ -1,0 +1,97 @@
+/* Подключаем твои шрифты из папки font */
+@font-face {
+    font-family: 'Denistina';
+    src: url('font/Denistina.woff2') format('woff2'), url('font/Denistina.ttf') format('truetype');
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: 'Evolventa';
+    src: url('font/Evolventa.woff2') format('woff2'), url('font/Evolventa.ttf') format('truetype');
+    font-weight: normal;
+}
+
+:root {
+    --main-font: 'Evolventa', sans-serif;
+    --accent-font: 'Denistina', cursive;
+    --peach: #F48F6B;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: var(--main-font);
+    background: #fff;
+    color: #333;
+    overflow-x: hidden;
+}
+
+.container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+/* Прелоадер */
+#preloader {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    background: #fff; display: flex; justify-content: center; align-items: center; z-index: 1000;
+}
+.loader-circle {
+    width: 12px; height: 12px; background: var(--peach); border-radius: 50%;
+    animation: pulse 1.2s infinite ease-in-out;
+}
+@keyframes pulse { 0%, 100% { transform: scale(1); opacity: 0.5; } 50% { transform: scale(1.8); opacity: 1; } }
+
+/* Шапка */
+.header { padding: 40px 0; border-bottom: 1px solid #eee; margin-bottom: 40px; }
+.header-inner { display: flex; justify-content: space-between; align-items: center; }
+.logo { font-size: 18px; font-weight: 400; text-decoration: none; color: #000; }
+.nav-link { text-decoration: none; color: #000; font-size: 16px; }
+
+/* Hero */
+.hero { display: flex; align-items: center; justify-content: space-between; padding-bottom: 80px; }
+.hero-content { flex: 1; }
+.hero-title-img { max-width: 450px; width: 100%; margin-bottom: 30px; display: block; }
+.hero-text { max-width: 450px; font-weight: 300; line-height: 1.5; }
+.hero-text p { margin-bottom: 20px; }
+.accent-text { font-family: var(--accent-font); color: var(--peach); font-size: 1.3em; }
+
+.hero-image { flex: 1; display: flex; justify-content: flex-end; }
+.main-photo { max-width: 980px; width: 100%; height: auto; }
+
+/* Сетка проектов */
+.projects { padding-bottom: 100px; }
+.section-title { font-size: 24px; font-weight: 400; margin-bottom: 50px; }
+
+.projects-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; /* Центрирует 2 нижние картинки */
+    gap: 30px;
+}
+
+.project-item {
+    width: calc(33.333% - 20px); /* 3 в ряд */
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.project-item img { width: 100%; height: auto; display: block; }
+
+/* Анимация наведения */
+.project-item:hover {
+    transform: scale(1.05) translateY(-5px);
+}
+
+/* Футер */
+.footer { padding: 40px 0; border-top: 1px solid #eee; }
+.footer-inner { display: flex; justify-content: space-between; font-size: 14px; color: #888; }
+.socials a { margin-left: 20px; text-decoration: none; color: #333; }
+
+/* Адаптивность */
+@media (max-width: 992px) {
+    .hero { flex-direction: column; text-align: left; }
+    .hero-image { margin-top: 40px; justify-content: center; }
+    .project-item { width: calc(50% - 15px); } /* 2 в ряд на планшетах */
+}
+
+@media (max-width: 600px) {
+    .project-item { width: 100%; } /* 1 в ряд на мобилках */
+    .hero-title-img { max-width: 300px; }
+}
