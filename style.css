@@ -40,6 +40,25 @@ body {
 @keyframes pulse { 0%, 100% { transform: scale(1); opacity: 0.5; } 50% { transform: scale(1.8); opacity: 1; } }
 
 /* Шапка */
+/* ---- Sticky Header ---- */
+.header--sticky {
+    position: sticky;
+    top: 0;
+    background: #fff;
+    z-index: 100;
+    border-bottom: 1px solid #eee;
+    margin-bottom: 0;
+    padding: 24px 0;
+    /* плавная тень при скролле добавляется через JS */
+    transition: box-shadow 0.3s ease;
+}
+.header--sticky.scrolled {
+    box-shadow: 0 2px 16px rgba(0,0,0,0.06);
+}
+
+.nav-link--active {
+    color: var(--peach);
+}
 .header { padding: 40px 0; border-bottom: 1px solid #eee; margin-bottom: 40px; }
 .header-inner { display: flex; justify-content: space-between; align-items: center; }
 .logo { font-size: 18px; font-weight: 400; text-decoration: none; color: #000; }

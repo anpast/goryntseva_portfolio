@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Date ideas | Горынцева Анна</title>
+
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="project.css">
+</head>
+<body>
+
+    <div id="preloader">
+        <div class="loader-circle"></div>
+    </div>
+
+    <div class="site-wrapper">
+
+        <!-- ШАПКА — sticky -->
+        <header class="header header--sticky container">
+            <div class="header-inner">
+                <a href="index.html" class="logo"><b>Горынцева Анна</b></a>
+                <nav class="nav">
+                    <a href="about.html" class="nav-link">обо мне</a>
+                </nav>
+            </div>
+        </header>
+
+        <main class="project-main">
+
+            <!-- ШАПКА ПРОЕКТА: название + описание + год -->
+            <section class="project-hero container">
+                <div class="project-hero__meta">
+                    <h1 class="project-hero__title">Date ideas</h1>
+                    <p class="project-hero__desc">Telegram-канал про отношения. Продвижение и дизайн </p>
+                    <span class="project-hero__year">2022-2026</span>
+                </div>
+            </section>
+
+            <!-- ПРЕВЬЮ: два изображения рядом + стрелки переключения -->
+            <section class="project-preview container">
+                <div class="project-preview__images">
+                    <div class="project-preview__img-wrap">
+                        <!-- Левое изображение — логотип/обложка -->
+                        <img src="images/p5-cover.jpg" alt="Date ideas — обложка" class="project-preview__img">
+                    </div>
+                    <div class="project-preview__img-wrap">
+                        <!-- Правое изображение — скриншоты -->
+                        <img src="images/p5-screens.jpg" alt="Date ideas — экраны" class="project-preview__img">
+                    </div>
+                </div>
+
+                <!-- Стрелки переключения проектов -->
+                <div class="project-nav">
+                    <a href="project5.html" class="project-nav__arrow project-nav__arrow--prev" id="prevProject" aria-label="Предыдущий проект">
+                        <svg width="40" height="14" viewBox="0 0 40 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M0 7H38M38 7L32 1M38 7L32 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" transform="scale(-1,1) translate(-40,0)"/>
+                        </svg>
+                    </a>
+                    <span class="project-nav__label">/* листать проекты */</span>
+                    <a href="project2.html" class="project-nav__arrow project-nav__arrow--next" id="nextProject" aria-label="Следующий проект">
+                        <svg width="40" height="14" viewBox="0 0 40 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M0 7H38M38 7L32 1M38 7L32 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                </div>
+            </section>
+
+            <!-- О ПРОЕКТЕ -->
+            <section class="project-about container">
+                <h2 class="project-section-title accent-handwrite">немного о самом проекте:</h2>
+                <div class="project-about__body">
+                    <div class="project-about__text">
+                        <p>“Date ideas” – авторский канал про отношения </p>
+                        <p>Полный цикл создания и продвижения брендов в соцсетях. За 4 года проект собрал аудиторию свыше 50 000 подписчиков. Работа включала разработку нейминга, позиционирования, фирменного стиля, создание SMM-шаблонов для контента и закупку/продажу рекламы. Отличный пример того, как дизайн работает в связке с маркетингом.</p>
+                        </div>
+                </div>
+            </section>
+
+            <!-- ГАЛЕРЕЯ -->
+            <section class="project-gallery container">
+                <h2 class="project-section-title accent-handwrite">галерея проекта:</h2>
+                <div class="project-gallery__image-wrap">
+                    <!-- Одно большое изображение галереи -->
+                    <img src="images/p5-gallery.jpg" alt="Галерея проекта Date ideas" class="project-gallery__image">
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="footer container">
+            <div class="footer-inner">
+                <p>&copy; 2026 Горынцева Анна. Все права защищены.</p>
+                <div class="socials">
+                    <a href="https://t.me/yourusername" target="_blank">тг</a>
+                    <a href="https://vk.com/yourusername" target="_blank">вк</a>
+                </div>
+            </div>
+        </footer>
+
+    </div><!-- /site-wrapper -->
+
+    <script src="script.js"></script>
+    <script src="project.js"></script>
+</body>
+</html>
